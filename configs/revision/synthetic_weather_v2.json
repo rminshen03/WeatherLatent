@@ -1,0 +1,27 @@
+{
+  "output": ".local/weather",
+  "data_output": ".local/weather_data",
+  "seed": 42,
+  "issue_step_hours": 6,
+  "forecast_leads": 31,
+  "history_hours": 168,
+  "model": {
+    "n_estimators": 120,
+    "max_depth": 4,
+    "learning_rate": 0.05,
+    "min_child_weight": 10,
+    "reg_lambda": 5,
+    "tree_method": "hist",
+    "n_jobs": 2
+  },
+  "datasets": {
+    "dataset_a": {
+      "requires_local_config": true
+    },
+    "dataset_b": {
+      "requires_local_config": true
+    }
+  },
+  "scope": "Utility-specific paths, source columns, split boundaries and calendar settings are required from an authorized local configuration. No public identity mapping.",
+  "anomaly_features": true
+}

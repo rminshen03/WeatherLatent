@@ -1,0 +1,24 @@
+{
+  "output": ".local/evaluation/main_panel",
+  "seed": 42,
+  "excluded_display_baselines": [
+    "TFT"
+  ],
+  "datasets": {
+    "caiso": {
+      "load_config": "configs/revision/spatial_weather_v1/expanded_equal/load.json",
+      "suite_output": "reports/revision/spatial_weather_v1/expanded_equal/suite",
+      "weather_input": "32 stations, fixed equal weights"
+    },
+    "dataset_a": {
+      "load_config": "configs/revision/world_model/synthetic_dataset_a_load_v2.json",
+      "suite_output": ".local/utility_suite",
+      "weather_input": "Authorized utility weather inputs"
+    },
+    "dataset_b": {
+      "load_config": "configs/revision/world_model/synthetic_dataset_b_load_v2.json",
+      "suite_output": ".local/utility_suite",
+      "weather_input": "Authorized utility weather inputs"
+    }
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "output": ".local/utility_suite",
+  "datasets": {
+    "dataset_a": "configs/revision/world_model/synthetic_dataset_a_load_v2.json",
+    "dataset_b": "configs/revision/world_model/synthetic_dataset_b_load_v2.json"
+  },
+  "baselines": [
+    "xgboost",
+    "lstm",
+    "transformer",
+    "deepar",
+    "timexer",
+    "chronos2"
+  ],
+  "seed": 42,
+  "sampling_seed": 3042,
+  "samples": 100,
+  "rssm": {
+    "hidden_dim": 76,
+    "latent_dim": 4,
+    "max_epochs": 40,
+    "batch_size": 128,
+    "learning_rate": 0.0005,
+    "weight_decay": 0.0001,
+    "burn_in": 120,
+    "training_samples": 8,
+    "validation_samples": 64,
+    "history_loss_weight": 0.1,
+    "variogram_weight": 0.05
+  },
+  "scope": "Authorized local utility data; public metrics use RSSM-relative indices. Private data, calendar and split parameters are supplied locally.",
+  "mechanism_methods": [
+    "Base",
+    "StateOnly",
+    "FutureOnlyComplement",
+    "StateComplement"
+  ],
+  "generated_config_dir": ".local/generated_utility_configs"
+}

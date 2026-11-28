@@ -1,0 +1,40 @@
+{
+  "datasets": {
+    "dataset_a": {
+      "csv_path": "<authorized local CSV>",
+      "time_column": "datetime",
+      "input_timezone": "<source timezone>",
+      "calendar_timezone": "<authorized calendar timezone>",
+      "column_map": {
+        "load": "load",
+        "temperature": "temperature",
+        "humidity": "humidity",
+        "cloud": "cloud",
+        "wind": "wind"
+      },
+      "weather_fit_end": "<private boundary>",
+      "load_train_start": "<private boundary>",
+      "validation_start": "<private boundary>",
+      "test_start": "<private boundary>",
+      "end": "<private boundary>"
+    },
+    "dataset_b": {
+      "csv_path": "<authorized local CSV>",
+      "time_column": "datetime",
+      "input_timezone": "<source timezone>",
+      "calendar_timezone": "<authorized calendar timezone>",
+      "column_map": {
+        "load": "load",
+        "temperature": "temperature",
+        "humidity": "humidity",
+        "cloud": "cloud",
+        "wind": "wind"
+      },
+      "weather_fit_end": "<private boundary>",
+      "load_train_start": "<private boundary>",
+      "validation_start": "<private boundary>",
+      "test_start": "<private boundary>",
+      "end": "<private boundary>"
+    }
+  }
+}

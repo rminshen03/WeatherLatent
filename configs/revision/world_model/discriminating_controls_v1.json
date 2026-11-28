@@ -1,0 +1,10 @@
+{
+  "output": "reports/revision/discriminating_controls_v1",
+  "mechanism_config": "configs/revision/world_model/complementary_revision_v1.json",
+  "weather_modes": ["full", "no_explicit_revision"],
+  "revision_feature_indices": [29, 30, 31, 32, 38, 39, 40, 41],
+  "output_control_modes": 5,
+  "budget_matching": "Same181 issue-time inputs,182x5 coefficients,60 Adam steps, same CRPS/regularization, posterior-scaled per-hour squared sensitivity budget. Output uses fixed smooth cosine directions instead of state Jacobian directions; fitted independently.",
+  "weather_scope": "Adapter-level explicit revision ablation only. Frozen RSSM, forecast mean, geometry and old-forecast innovations may still encode forecast versions. No claim of end-to-end latest-only forecasting.",
+  "scope": "Two fixed discriminating experiments on already-viewed ISNE development data. Preserve all negative controls. No new core training, no hyperparameter sweep, no independent confirmation."
+}

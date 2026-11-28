@@ -1,0 +1,49 @@
+{
+  "output": ".local/dataset_b/load",
+  "windows": ".local/weather_data/pilot/dataset_b/windows.npz",
+  "seed": 42,
+  "sampling_seed": 3042,
+  "samples": 100,
+  "history_hours": 168,
+  "prediction_with_bridge": 25,
+  "max_epochs": 40,
+  "batch_size": 32,
+  "learning_rate": 0.001,
+  "weight_decay": 0.0001,
+  "hidden_dim": 64,
+  "layers": 2,
+  "heads": 4,
+  "feedforward_dim": 128,
+  "dropout": 0.1,
+  "patch_len": 24,
+  "xgboost": {
+    "n_estimators": 300,
+    "max_depth": 4,
+    "learning_rate": 0.05,
+    "min_child_weight": 5,
+    "reg_lambda": 1.0,
+    "early_stopping_rounds": 25,
+    "tree_method": "hist",
+    "n_jobs": 4
+  },
+  "chronos_model": "data/pretrained/chronos-2",
+  "chronos_batch_size": 256,
+  "calibration_window_days": 28,
+  "maturity_delay_hours": 7,
+  "minimum_mature": 20,
+  "calibration_ridge_alpha": 10.0,
+  "primary_postprocessing": "same daily causal Ridge mean correction plus matured empirical residual marginals and path copula used by existing references",
+  "scope": "Authorized local utility dataset; absolute forecasts and statistics are private. Export only RSSM-relative metrics.",
+  "primary_evaluation_panel": [
+    "MAE",
+    "MSE",
+    "CRPS"
+  ],
+  "supplemental_evaluation_panel": [
+    "peak interval score",
+    "ramp interval score",
+    "coverage",
+    "width"
+  ],
+  "selection": "Fixed architecture/budget; checkpoint selected on the authorized local validation split."
+}

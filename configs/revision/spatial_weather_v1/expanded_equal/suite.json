@@ -1,0 +1,37 @@
+{
+  "output": "reports/revision/spatial_weather_v1/expanded_equal/suite",
+  "datasets": {
+    "caiso": "configs/revision/spatial_weather_v1/expanded_equal/load.json"
+  },
+  "baselines": [
+    "xgboost",
+    "lstm",
+    "transformer",
+    "deepar",
+    "timexer",
+    "chronos2"
+  ],
+  "seed": 42,
+  "sampling_seed": 3042,
+  "samples": 100,
+  "rssm": {
+    "hidden_dim": 76,
+    "latent_dim": 4,
+    "max_epochs": 40,
+    "batch_size": 128,
+    "learning_rate": 0.0005,
+    "weight_decay": 0.0001,
+    "burn_in": 120,
+    "training_samples": 8,
+    "validation_samples": 64,
+    "history_loss_weight": 0.1,
+    "variogram_weight": 0.05
+  },
+  "scope": "Fixed spatial weather comparison with preserved CAISO PST labels. Frozen2019 XGBoost weather source. Official2010 county population and representative-point distances; whole-state demand proxy, not exact CAISO load weights. No test-based selection of station weights. Same information and unchanged mechanism fitting in each arm; matched XGBoost/LSTM input controls.",
+  "mechanism_methods": [
+    "Base",
+    "StateOnly",
+    "FutureOnlyComplement",
+    "StateComplement"
+  ]
+}

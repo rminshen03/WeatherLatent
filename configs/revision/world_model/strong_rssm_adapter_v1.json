@@ -1,0 +1,14 @@
+{
+  "output": "reports/revision/strong_rssm_adapter_v1",
+  "seed": 42,
+  "sampling_seed": 3042,
+  "samples": 100,
+  "window_days": 28,
+  "maturity_delay_hours": 7,
+  "minimum_mature": 20,
+  "ridge_alpha": 10.0,
+  "state_projection_regularization_load_scale_fraction": 0.1,
+  "process_dependence_blend": 0.5,
+  "neighbors": 40,
+  "scope": "Frozen strong ResponseWorldModel h76 z4, ordinary calibration preserved. Causal fitted state transport, local Jacobian covariance approximation and conditional future dependence. Single-seed already-viewed development test; no new neural training, no independent confirmation or exact nonlinear filtering claim."
+}

@@ -1,0 +1,34 @@
+{
+  "output": "reports/revision/spatial_weather_v1/expanded_equal/weather",
+  "data_output": "data/revision/spatial_weather_v1/expanded_equal",
+  "seed": 42,
+  "issue_step_hours": 6,
+  "forecast_leads": 31,
+  "history_hours": 168,
+  "model": {
+    "n_estimators": 120,
+    "max_depth": 4,
+    "learning_rate": 0.05,
+    "min_child_weight": 10,
+    "reg_lambda": 5,
+    "tree_method": "hist",
+    "n_jobs": 2
+  },
+  "datasets": {
+    "caiso": {
+      "weather_fit_end": "2020-01-01",
+      "load_train_start": "2020-01-01",
+      "validation_start": "2022-01-01",
+      "test_start": "2023-01-01",
+      "end": "2024-01-01",
+      "calendar_timezone": "source_PST_standard_time_labels",
+      "load_units": "MW",
+      "preserve_source_hour_labels": true,
+      "weather_source_timezone_assumption": "Meteostat default UTC; mapped to PST fixedUTC-8, never DST shifting load labels",
+      "station_manifest": "configs/revision/spatial_weather_v1/expanded_equal/stations.csv",
+      "spatial_fusion": "equal"
+    }
+  },
+  "scope": "Fixed spatial weather comparison with preserved CAISO PST labels. Frozen2019 XGBoost weather source. Official2010 county population and representative-point distances; whole-state demand proxy, not exact CAISO load weights. No test-based selection of station weights.",
+  "anomaly_features": true
+}

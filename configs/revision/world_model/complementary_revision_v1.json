@@ -1,0 +1,16 @@
+{
+  "output": "reports/revision/complementary_revision_v1",
+  "source_config": "configs/revision/world_model/strong_rssm_adapter_v1.json",
+  "steps": 60,
+  "learning_rate": 0.04,
+  "regularization": 0.01,
+  "state_trust_std": 2.0,
+  "location_modes": 6,
+  "maximum_location_std": 0.75,
+  "lead_groups": 3,
+  "maximum_scale": 1.5,
+  "posterior_variance_fraction_cap": 0.8,
+  "block_normalization": true,
+  "latent_branch_weight": 0.25,
+  "scope": "Designed development experiment to strengthen I1 by directly fitting task CRPS in actual posterior-state coordinates, then evaluate response-orthogonal I2 against unrestricted and ordinary controls. Must report unconstrained I2-only and unconstrained joint; no claim of necessity merely from restricting I2. Frozen existing core, previously viewed months, no independent confirmation or hyperparameter sweep."
+}
